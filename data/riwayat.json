@@ -1,0 +1,102 @@
+{
+ "percakapan": [
+  {
+   "id": "0287342cf0",
+   "judul": "apa saja hak subjek data pribadi?",
+   "dibuat": "2026-12-02T20:36:55",
+   "diubah": "2026-12-02T20:37:56",
+   "disematkan": false,
+   "pesan": [
+    {
+     "peran": "user",
+     "isi": "apa saja hak subjek data pribadi?"
+    },
+    {
+     "peran": "assistant",
+     "isi": "Berikut hak Subjek Data Pribadi menurut Undang‑Undang PDP:\n\n- **Pasal 5** – Hak mendapatkan informasi tentang kejelasan identitas, dasar kepentingan hukum, tujuan permintaan dan penggunaan Data Pribadi, serta akuntabilitas pihak yang meminta Data Pribadi.  \n- **Pasal 6** – Hak melengkapi, memperbarui, dan/atau memperbaiki kesalahan atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan.  \n- **Pasal 7** – Hak mendapatkan akses dan memperoleh salinan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang‑undangan.  \n- **Pasal 8** – Hak mengakhiri pemrosesan, menghapus, dan/atau memusnahkan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang‑undangan.  \n- **Pasal 9** – Hak menarik kembali persetujuan pemrosesan Data Pribadi yang telah diberikan kepada Pengendali Data Pribadi.  \n- **Pasal 10** – Hak mengajukan keberatan atas keputusan yang hanya didasarkan pada pemrosesan otomatis (termasuk pemrofilan) yang menimbulkan akibat hukum atau dampak signifikan.  \n- **Pasal 11** – Hak menunda atau membatasi pemrosesan Data Pribadi secara sesuai dengan tujuan pemrosesan.  \n- **Pasal 12** – Hak menggugat dan menerima ganti rugi atas pelanggaran pemrosesan Data Pribadi tentang dirinya.  \n- **Pasal 13** – Hak (1) mendapatkan dan/atau menggunakan Data Pribadi dalam format yang dapat dibaca oleh sistem elektronik; dan (2) memindahkan Data Pribadi ke Pengendali Data Pribadi lainnya dengan komunikasi aman.",
+     "meta": {
+      "jalur": "DOKUMEN",
+      "jawaban": "Berikut hak Subjek Data Pribadi menurut Undang‑Undang PDP:\n\n- **Pasal 5** – Hak mendapatkan informasi tentang kejelasan identitas, dasar kepentingan hukum, tujuan permintaan dan penggunaan Data Pribadi, serta akuntabilitas pihak yang meminta Data Pribadi.  \n- **Pasal 6** – Hak melengkapi, memperbarui, dan/atau memperbaiki kesalahan atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan.  \n- **Pasal 7** – Hak mendapatkan akses dan memperoleh salinan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang‑undangan.  \n- **Pasal 8** – Hak mengakhiri pemrosesan, menghapus, dan/atau memusnahkan Data Pribadi tentang dirinya sesuai dengan ketentuan peraturan perundang‑undangan.  \n- **Pasal 9** – Hak menarik kembali persetujuan pemrosesan Data Pribadi yang telah diberikan kepada Pengendali Data Pribadi.  \n- **Pasal 10** – Hak mengajukan keberatan atas keputusan yang hanya didasarkan pada pemrosesan otomatis (termasuk pemrofilan) yang menimbulkan akibat hukum atau dampak signifikan.  \n- **Pasal 11** – Hak menunda atau membatasi pemrosesan Data Pribadi secara sesuai dengan tujuan pemrosesan.  \n- **Pasal 12** – Hak menggugat dan menerima ganti rugi atas pelanggaran pemrosesan Data Pribadi tentang dirinya.  \n- **Pasal 13** – Hak (1) mendapatkan dan/atau menggunakan Data Pribadi dalam format yang dapat dibaca oleh sistem elektronik; dan (2) memindahkan Data Pribadi ke Pengendali Data Pribadi lainnya dengan komunikasi aman.",
+      "halaman": [
+       2,
+       5,
+       6,
+       7,
+       19,
+       35,
+       36
+      ],
+      "sql": []
+     }
+    },
+    {
+     "peran": "user",
+     "isi": "Perusahaan mana yang kebocorannya terbanyak di 2024?"
+    },
+    {
+     "peran": "user",
+     "isi": "Perusahaan mana yang kebocorannya terbanyak di 2024?"
+    },
+    {
+     "peran": "user",
+     "isi": "Perusahaan mana yang kebocorannya terbanyak di 2024?"
+    },
+    {
+     "peran": "user",
+     "isi": "Perusahaan mana yang kebocorannya terbanyak di 2024?"
+    },
+    {
+     "peran": "user",
+     "isi": "Perusahaan mana yang kebocorannya terbanyak di 2024?"
+    },
+    {
+     "peran": "user",
+     "isi": "perusahaan mana yang kebocarannya terbanyak"
+    },
+    {
+     "peran": "assistant",
+     "isi": "Perusahaan dengan total kebocoran data terbanyak adalah **PT Bank Sentosa** dengan **1.150.000** data yang bocor.",
+     "meta": {
+      "jalur": "DATA",
+      "jawaban": "Perusahaan dengan total kebocoran data terbanyak adalah **PT Bank Sentosa** dengan **1.150.000** data yang bocor.",
+      "halaman": [],
+      "sql": [
+       "SELECT p.nama, SUM(k.jumlah_data_bocor) AS total_bocor\nFROM kasus k\nJOIN perusahaan p ON k.perusahaan_id = p.id\nGROUP BY p.id\nORDER BY total_bocor DESC\nLIMIT 1;"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fe5e55451e",
+   "judul": "apa saja hak subjek data pribadi?",
+   "dibuat": "2026-12-02T20:42:12",
+   "diubah": "2026-12-02T20:42:19",
+   "disematkan": false,
+   "pesan": [
+    {
+     "peran": "user",
+     "isi": "apa saja hak subjek data pribadi?"
+    },
+    {
+     "peran": "assistant",
+     "isi": "Berikut hak‑hak Subjek Data Pribadi menurut Undang‑Undang PDP:\n\n- **Pasal 5** – Hak mendapatkan informasi tentang kejelasan identitas, dasar kepentingan hukum, tujuan permintaan dan penggunaan Data Pribadi, serta akuntabilitas pihak yang meminta Data Pribadi.  \n- **Pasal 6** – Hak melengkapi, memperbarui, dan/atau memperbaiki kesalahan atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan.  \n- **Pasal 7** – Hak mendapatkan akses dan memperoleh salinan Data Pribadi tentang dirinya sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 8** – Hak mengakhiri pemrosesan, menghapus, dan/atau memusnahkan Data Pribadi tentang dirinya sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 9** – Hak menarik kembali persetujuan pemrosesan Data Pribadi yang telah diberikan kepada Pengendali Data Pribadi.  \n- **Pasal 10** – Hak mengajukan keberatan atas keputusan yang hanya didasarkan pada pemrosesan otomatis (termasuk pemrofilan) yang menimbulkan akibat hukum atau dampak signifikan.  \n- **Pasal 11** – Hak menunda atau membatasi pemrosesan Data Pribadi secara sesuai dengan tujuan pemrosesan.  \n- **Pasal 12** – Hak menggugat dan menerima ganti rugi atas pelanggaran pemrosesan Data Pribadi sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 13** – Hak (1) mendapatkan dan/atau menggunakan Data Pribadi dalam format yang dapat dibaca oleh sistem elektronik; dan (2) memindahkan Data Pribadi ke Pengendali Data Pribadi lain secara aman.",
+     "meta": {
+      "jalur": "DOKUMEN",
+      "jawaban": "Berikut hak‑hak Subjek Data Pribadi menurut Undang‑Undang PDP:\n\n- **Pasal 5** – Hak mendapatkan informasi tentang kejelasan identitas, dasar kepentingan hukum, tujuan permintaan dan penggunaan Data Pribadi, serta akuntabilitas pihak yang meminta Data Pribadi.  \n- **Pasal 6** – Hak melengkapi, memperbarui, dan/atau memperbaiki kesalahan atau ketidakakuratan Data Pribadi tentang dirinya sesuai dengan tujuan pemrosesan.  \n- **Pasal 7** – Hak mendapatkan akses dan memperoleh salinan Data Pribadi tentang dirinya sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 8** – Hak mengakhiri pemrosesan, menghapus, dan/atau memusnahkan Data Pribadi tentang dirinya sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 9** – Hak menarik kembali persetujuan pemrosesan Data Pribadi yang telah diberikan kepada Pengendali Data Pribadi.  \n- **Pasal 10** – Hak mengajukan keberatan atas keputusan yang hanya didasarkan pada pemrosesan otomatis (termasuk pemrofilan) yang menimbulkan akibat hukum atau dampak signifikan.  \n- **Pasal 11** – Hak menunda atau membatasi pemrosesan Data Pribadi secara sesuai dengan tujuan pemrosesan.  \n- **Pasal 12** – Hak menggugat dan menerima ganti rugi atas pelanggaran pemrosesan Data Pribadi sesuai ketentuan peraturan perundang‑undangan.  \n- **Pasal 13** – Hak (1) mendapatkan dan/atau menggunakan Data Pribadi dalam format yang dapat dibaca oleh sistem elektronik; dan (2) memindahkan Data Pribadi ke Pengendali Data Pribadi lain secara aman.",
+      "halaman": [
+       2,
+       5,
+       6,
+       7,
+       19,
+       35,
+       36
+      ],
+      "sql": []
+     }
+    }
+   ]
+  }
+ ]
+}
