@@ -20,7 +20,7 @@ ARSIP = Path(__file__).parent / "data" / "riwayat.json"
 
 CONTOH = [
     "Apa saja hak subjek data pribadi?",
-    "Perusahaan mana yang kebocorannya terbanyak di 2024?",
+    "Perusahaan mana yang kebocorannya terbanyak?",
     "Perusahaan mana yang denda terbesar, dan apa kewajiban perusahaan saat data bocor menurut UU?",
 ]
 
